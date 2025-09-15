@@ -1,0 +1,10 @@
+Démarrage de Mosquitto : 
+"C:\Program Files\mosquitto\mosquitto.exe" -c "C:\Program Files\mosquitto\mosquitto.conf" -v
+
+
+Connectection au topic : 
+"C:\Program Files\mosquitto\mosquitto_sub.exe" -h localhost -t sensors/request
+
+
+Tuer le processus : 
+taskkill /F /IM mosquitto.exe
